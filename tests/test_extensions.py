@@ -134,6 +134,7 @@ class ExtensionGuiTests(unittest.TestCase):
         self.app.login_password.set("Password1")
         self.app.login_confirm.set("Password1")
         self.app.login_button.invoke()
+        self.assertTrue(self.app.wait_login())
         if admin:
             users = self.app.auth.store.read()
             users["student"]["role"] = "admin"
@@ -151,9 +152,11 @@ class ExtensionGuiTests(unittest.TestCase):
         self.app.login_name.set("Student")
         self.app.login_password.set("bad")
         self.app.login_button.invoke()
+        self.assertTrue(self.app.wait_login())
         self.assertTrue(self.app.login_error.cget("text"))
         self.app.login_password.set("Password1")
         self.app.login_button.invoke()
+        self.assertTrue(self.app.wait_login())
         self.assertEqual(self.app.user["name"], "Student")
         self.app.logout()
         self.app.enter_guest()

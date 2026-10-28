@@ -99,6 +99,27 @@ class GuiTests(unittest.TestCase):
             self.app.start_quiz([self.app.questions[0]])
             error.assert_called_once()
 
+    def test_login_password_toggle_error_and_narrow_layout(self):
+        self.app.logout()
+        self.app.login_page()
+        self.assertEqual(self.app.password_entries[0].cget("show"), "•")
+        self.app.password_toggle.invoke()
+        self.assertEqual(self.app.password_entries[0].cget("show"), "")
+        self.app.password_toggle.invoke()
+        self.assertEqual(self.app.password_entries[0].cget("show"), "•")
+        self.app.login_button.invoke()
+        self.assertIn("请输入用户名", self.app.login_error.cget("text"))
+        self.app.login_page(True)
+        self.assertIn("注册并进入", self.app.login_button.cget("text"))
+        self.root.geometry("700x620")
+        self.root.update()
+        self.app._layout_login()
+        self.root.geometry("1100x720")
+        self.root.update()
+        self.app._layout_login()
+        self.app.enter_guest()
+        self.assertTrue(self.app.signed_in)
+
 
 if __name__ == "__main__":
     unittest.main()

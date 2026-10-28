@@ -13,7 +13,7 @@
     ],
     "answer": "Roots",
     "explanation": "Roots absorb water and minerals from soil.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI001.png",
     "option_images": null
   },
   {
@@ -30,7 +30,7 @@
     ],
     "answer": "Mars",
     "explanation": "Iron oxide on its surface gives Mars a reddish appearance.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI002.png",
     "option_images": null
   },
   {
@@ -47,7 +47,7 @@
     ],
     "answer": "Copper",
     "explanation": "Copper is a metal with mobile electrons that conduct electricity.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI003.png",
     "option_images": null
   },
   {
@@ -64,7 +64,7 @@
     ],
     "answer": "Ice",
     "explanation": "Ice is water in its solid state.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI004.png",
     "option_images": null
   },
   {
@@ -81,7 +81,7 @@
     ],
     "answer": "Carbon dioxide",
     "explanation": "Plants use carbon dioxide and water to make sugars using light energy.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI005.png",
     "option_images": null
   },
   {
@@ -98,7 +98,7 @@
     ],
     "answer": "Heart",
     "explanation": "The heart contracts to pump blood through blood vessels.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI006.png",
     "option_images": null
   },
   {
@@ -115,7 +115,7 @@
     ],
     "answer": "Cell",
     "explanation": "Cells are the basic structural and functional units of living organisms.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI007.png",
     "option_images": null
   },
   {
@@ -132,7 +132,7 @@
     ],
     "answer": "Plants",
     "explanation": "Herbivores feed on plants or plant material.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI008.png",
     "option_images": null
   },
   {
@@ -149,7 +149,7 @@
     ],
     "answer": "Nucleus",
     "explanation": "Most DNA in a typical animal cell is stored in its nucleus.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI009.png",
     "option_images": null
   },
   {
@@ -166,7 +166,7 @@
     ],
     "answer": "Gravity",
     "explanation": "Gravity attracts objects with mass toward one another.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI010.png",
     "option_images": null
   },
   {
@@ -183,7 +183,7 @@
     ],
     "answer": "Newton",
     "explanation": "Force is measured in newtons; watts measure power and joules measure energy.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI011.png",
     "option_images": null
   },
   {
@@ -200,7 +200,7 @@
     ],
     "answer": "Light",
     "explanation": "Light travels much faster than sound, explaining the delay between lightning and thunder.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI012.png",
     "option_images": null
   },
   {
@@ -217,7 +217,7 @@
     ],
     "answer": "6 N",
     "explanation": "Newton's second law gives F = ma = 2 × 3 = 6 N.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI013.png",
     "option_images": null
   },
   {
@@ -234,7 +234,7 @@
     ],
     "answer": "Evaporation",
     "explanation": "Evaporation is a change from liquid to gas at the surface.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI014.png",
     "option_images": null
   },
   {
@@ -251,7 +251,7 @@
     ],
     "answer": "Oxygen",
     "explanation": "Oxygen consists of one type of atom; water and table salt are compounds.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI015.png",
     "option_images": null
   },
   {
@@ -268,7 +268,7 @@
     ],
     "answer": "6",
     "explanation": "A neutral atom has equal numbers of positively charged protons and negatively charged electrons.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI016.png",
     "option_images": null
   },
   {
@@ -285,7 +285,7 @@
     ],
     "answer": "The Sun",
     "explanation": "The Sun is the star at the center of our solar system.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI017.png",
     "option_images": null
   },
   {
@@ -302,7 +302,7 @@
     ],
     "answer": "Earth rotating on its axis",
     "explanation": "As Earth rotates, different regions face toward or away from the Sun.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI018.png",
     "option_images": null
   },
   {
@@ -319,7 +319,7 @@
     ],
     "answer": "Solar energy",
     "explanation": "Sunlight is replenished naturally; coal and oil are finite fossil fuels.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI019.png",
     "option_images": null
   },
   {
@@ -336,7 +336,7 @@
     ],
     "answer": "Recycle nutrients from dead matter",
     "explanation": "Decomposers break down dead organisms and return nutrients to the ecosystem.",
-    "question_image": null,
+    "question_image": "assets/images/questions/SCI020.png",
     "option_images": null
   }
 ]

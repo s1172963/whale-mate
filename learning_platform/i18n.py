@@ -24,6 +24,18 @@ class Translator:
             raise DataError("语言设置文件损坏，请修复或备份后移走 settings.json。")
         return data
 
+    def motion_enabled(self) -> bool:
+        # Default off so scoring/navigation stay snappy; users can enable in Settings.
+        try:
+            return self._settings().get("motion", False) is True
+        except DataError:
+            return False
+
+    def set_motion(self, enabled: bool):
+        data = self._settings()
+        data["motion"] = bool(enabled)
+        self.store.write(data)
+
     def set_language(self, language: str):
         if language not in {"zh", "en"}:
             raise ValueError("Unsupported language")

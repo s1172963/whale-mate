@@ -224,12 +224,20 @@ class RoleGuiTests(unittest.TestCase):
 
     def texts(self, parent=None):
         values = []
-        for widget in (parent or self.app.body).winfo_children():
-            try:
-                values.append(str(widget.cget("text")))
-            except tk.TclError:
-                pass
-            values.extend(self.texts(widget))
+        if parent is None:
+            roots = [self.app.body]
+            host = getattr(self.app, "login_host", None)
+            if host is not None and str(host) and host.winfo_exists():
+                roots.append(host)
+        else:
+            roots = [parent]
+        for root in roots:
+            for widget in root.winfo_children():
+                try:
+                    values.append(str(widget.cget("text")))
+                except tk.TclError:
+                    pass
+                values.extend(self.texts(widget))
         return values
 
     def enter(self, user):

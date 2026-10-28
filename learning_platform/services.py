@@ -32,6 +32,20 @@ def image_path(root, value):
     return path
 
 
+def subject_image(root, subject):
+    """Soft colour-block art for a subject when a question has no image."""
+    key = (subject or "").strip().lower()
+    name = "english"
+    if "math" in key:
+        name = "mathematics"
+    elif "sci" in key:
+        name = "science"
+    path = image_path(root, f"assets/images/subjects/{name}.png")
+    if path.is_file():
+        return path
+    return image_path(root, "assets/images/placeholder.png")
+
+
 class QuizEngine:
     def __init__(self, questions, repository, review=False):
         if not questions:

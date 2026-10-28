@@ -13,7 +13,7 @@
     ],
     "answer": "苹果",
     "explanation": "Apple means 苹果 in Chinese.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG001.png",
     "option_images": null
   },
   {
@@ -30,7 +30,7 @@
     ],
     "answer": "Cold",
     "explanation": "Cold is the opposite of hot.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG002.png",
     "option_images": null
   },
   {
@@ -47,7 +47,7 @@
     ],
     "answer": "She goes to school.",
     "explanation": "Use goes with the third-person singular subject she in the present simple.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG003.png",
     "option_images": null
   },
   {
@@ -64,7 +64,7 @@
     ],
     "answer": "Children",
     "explanation": "Child has the irregular plural children.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG004.png",
     "option_images": null
   },
   {
@@ -81,7 +81,7 @@
     ],
     "answer": "Huge",
     "explanation": "Huge means very large.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG005.png",
     "option_images": null
   },
   {
@@ -98,7 +98,7 @@
     ],
     "answer": "Glad",
     "explanation": "Glad means pleased or happy.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG006.png",
     "option_images": null
   },
   {
@@ -115,7 +115,7 @@
     ],
     "answer": "Blue",
     "explanation": "Blue names a color.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG007.png",
     "option_images": null
   },
   {
@@ -132,7 +132,7 @@
     ],
     "answer": "Fast",
     "explanation": "Quick and fast both describe speed.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG008.png",
     "option_images": null
   },
   {
@@ -149,7 +149,7 @@
     ],
     "answer": "Selfish",
     "explanation": "A selfish person puts their own needs first, unlike a generous person.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG009.png",
     "option_images": null
   },
   {
@@ -166,7 +166,7 @@
     ],
     "answer": "am",
     "explanation": "Use am with the subject I.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG010.png",
     "option_images": null
   },
   {
@@ -183,7 +183,7 @@
     ],
     "answer": "are",
     "explanation": "Use are with the plural subject they.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG011.png",
     "option_images": null
   },
   {
@@ -200,7 +200,7 @@
     ],
     "answer": "went",
     "explanation": "Went is the simple past form; gone is the past participle.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG012.png",
     "option_images": null
   },
   {
@@ -217,7 +217,7 @@
     ],
     "answer": "an",
     "explanation": "Use an before the vowel sound at the beginning of umbrella.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG013.png",
     "option_images": null
   },
   {
@@ -234,7 +234,7 @@
     ],
     "answer": "would have",
     "explanation": "The third conditional uses would have plus a past participle for an unreal past result.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG014.png",
     "option_images": null
   },
   {
@@ -251,7 +251,7 @@
     ],
     "answer": "Dinner was cooked by the chef.",
     "explanation": "In the passive voice, the subject receives the action: was cooked.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG015.png",
     "option_images": null
   },
   {
@@ -268,7 +268,7 @@
     ],
     "answer": "Three",
     "explanation": "Two cats plus one dog equals three pets.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG016.png",
     "option_images": null
   },
   {
@@ -285,7 +285,7 @@
     ],
     "answer": "He woke up late.",
     "explanation": "The sentence explicitly states the cause: he woke up late.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG017.png",
     "option_images": null
   },
   {
@@ -302,7 +302,7 @@
     ],
     "answer": "Unwilling",
     "explanation": "Reluctant means hesitant or unwilling to do something.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG018.png",
     "option_images": null
   },
   {
@@ -319,7 +319,7 @@
     ],
     "answer": "Better",
     "explanation": "Good has the irregular comparative better and superlative best.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG019.png",
     "option_images": null
   },
   {
@@ -336,7 +336,7 @@
     ],
     "answer": "is",
     "explanation": "In formal usage neither is singular, so it takes is.",
-    "question_image": null,
+    "question_image": "assets/images/questions/ENG020.png",
     "option_images": null
   }
 ]
