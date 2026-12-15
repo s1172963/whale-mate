@@ -2,6 +2,17 @@
 
 完全离线的 Tkinter 桌面应用，使用 Python 标准库和 JSON。包含 English、Mathematics、Science 三科共 60 道示例题（每科 20 道），以及题干图片和选项图片示例。
 
+## 团队与贡献 / Team & Contributions
+
+- **核心开发者 · 最终版本负责人 / Core Developer & Final Release Lead — YUAN YINGCONG（GitHub: @s1172963）**
+  设计并交付 `final-modified` 最终版本（commit `9433c61`，作者 `s1172963`），是项目最终交付版本的主要实现者：
+  - **UI/UX 全面升级**：新增界面动效系统（`learning_platform/motion.py`）、设计令牌（`learning_platform/ui_tokens.py`）、可复用控件库（`learning_platform/widgets.py`）；重构主界面 `gui.py`、完善中英文本地化 `i18n.py` / `locales/en.json`。
+  - **题库内容与视觉素材**：设计并程序化生成 60 张题目插图与三科主题图（`scripts/generate_question_art.py`、`scripts/make_placeholders.py`），同步更新 `data/questions/*.json` 题库数据。
+  - **设计与开发文档**：撰写 `DESIGN.md`（界面与交互设计）与 `docs/IMAGE_MATCHING.md`（题图匹配规范）。
+  - **质量保障与验证**：扩展并维护测试（`tests/test_extensions.py`、`tests/test_gui.py`、`tests/test_roles_and_language.py`），编写端到端对战/多轮试玩脚本（`_dual_play_yyc.py`、`_fast_play_yyc.py`）对原始版与修改版进行比对验证。
+- **其他组员**：Scott Wu 等（完成 v1.2 基础版本，`main` 分支 `4043e0e`）。
+- 本项目为 INT6181 课程小组作业；原始小组仓库为 `s1176962-ai/INT6181GroupAssessment`，本仓库为镜像并包含由 **YUAN YINGCONG** 交付的 `final-modified` 最终版本分支（默认分支即 `final-modified`）。
+
 ## 环境与启动
 
 推荐 Python 3.10 或以上，安装时包含 Tcl/Tk（Windows 官方 Python 安装器默认提供）。无需 pip 安装依赖。当前实测环境：Windows、Python 3.13.9、Tk 8.6。
