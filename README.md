@@ -2,13 +2,11 @@
 
 **A 100% Python (Tkinter/ttk) offline desktop quiz platform** — Duolingo-style daily practice, configurable question banks, a guided AI tutor (Big Whale AI), a gamified AI Battle mode, mistake book & learning history with CSV/PDF export, and a full multi-role account/question-bank management system.
 
-> INT6181 *Applied Programming with Python* 课程项目 · **Core Developer: YUAN YINGCONG ([@s1172963](https://github.com/s1172963))**
+> **Core Developer: YUAN YINGCONG ([@s1172963](https://github.com/s1172963))**
 
 ## 🎁 最终成品 / Final Deliverable
 
 - **Windows 成品包（开箱即用）**：[Releases · WhaleMate_v1.0_Windows.zip](https://github.com/s1172963/whale-mate/releases/tag/v1.0) — 解压后进入 `WhaleMateEXE` 双击 `WhaleMate.exe` 即可运行（无需安装 Python）。
-- **演示视频**：Release 附件 `whale-mate-opening-demo.mp4`。
-- **设计汇报 PPT**：[`docs/WhaleMate_Project_Design_Final_EN.pptx`](docs/WhaleMate_Project_Design_Final_EN.pptx)
 - **体验账号**：管理员 `admin` / `whaleme123`；普通用户 `demo` / `demo1234`（或直接以游客登录）。
 - **AI 功能**：Big Whale AI 助教 / AI 对战需在应用「设置」里填入你自己的大模型 API Key（支持 DeepSeek 兼容接口）；不配置也可以正常刷题、错题本、学习历史与题库管理。
 
@@ -69,7 +67,7 @@ python -m learning_platform
   - **设计与开发文档**：撰写 `DESIGN.md`、`docs/IMAGE_MATCHING.md`。
   - **质量保障与验证**：扩展维护 `tests/test_extensions.py`、`tests/test_gui.py`、`tests/test_roles_and_language.py`，编写端到端对战 / 多轮试玩脚本对原始版与修改版做比对验证。
 - **联合开发者 — Scott Wu（GitHub: s1176962）**：小组基础版本 v1.2（`main` 分支）。
-- 说明：本项目为 INT6181 课程小组作业；原始小组仓库为 `s1176962-ai/INT6181GroupAssessment`，本仓库为其镜像并包含最终交付的 `final-modified` 分支。
+- 说明：本仓库由原始小组协作仓库衍生而来，包含最终交付的 `final-modified` 分支。
 
 ## 📁 项目结构（节选）
 
@@ -89,4 +87,4 @@ tests/                        # unittest 测试（业务 / 存储 / i18n / GUI �
 
 ## 许可与用途
 
-本仓库为课程项目与作品展示用途；AI 形象（Big Whale AI）仅用于课程作业，不用于商业用途，如涉侵权将替换。
+本仓库用于作品展示；AI 形象（Big Whale AI）仅用于演示，不用于商业用途，如涉侵权将替换。
